@@ -28,6 +28,7 @@ checkpoints/
 # Large Trained Model Artifacts (> 10 MB excluded from GitHub; keep lightweight models)
 models/trained/extra_trees.joblib
 models/trained/random_forest.joblib
+models/trained/knn.joblib
 models/expansion/total_ac/model.joblib
 models/expansion/refrigerator/model.joblib
 models/expansion/kitchen/model.joblib
