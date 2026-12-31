@@ -38,3 +38,9 @@ models/expansion/kitchen/model.joblib
 Thumbs.db
 .vscode/
 .idea/
+
+# New Colab workflow outputs stay in Drive
+outputs/
+raw_data_csv/
+*.csv.tmp
+.deployment-cache/
