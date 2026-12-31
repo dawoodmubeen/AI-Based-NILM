@@ -93,9 +93,17 @@ def load_house_csv(csv_path: Path, float_dtype: str = "float32") -> pd.DataFrame
     df = pd.read_csv(
         csv_path,
         dtype=dtype_map,
-        parse_dates=["Date_Time"],
     )
-    df = df.sort_values("Date_Time").reset_index(drop=True)
+    # Handle both ISO strings and Google Sheets numeric serial dates
+    if pd.api.types.is_numeric_dtype(df["Date_Time"]):
+        df["Date_Time"] = pd.to_datetime(df["Date_Time"], unit="D", origin="1899-12-30", errors="coerce")
+    else:
+        num_ts = pd.to_numeric(df["Date_Time"], errors="coerce")
+        if num_ts.notna().mean() > 0.9:
+            df["Date_Time"] = pd.to_datetime(num_ts, unit="D", origin="1899-12-30", errors="coerce")
+        else:
+            df["Date_Time"] = pd.to_datetime(df["Date_Time"], errors="coerce")
+    df = df.dropna(subset=["Date_Time"]).sort_values("Date_Time").reset_index(drop=True)
     return df
 
 
