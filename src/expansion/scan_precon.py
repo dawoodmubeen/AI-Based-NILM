@@ -17,6 +17,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 import numpy as np
 import pandas as pd
+from src.config import get_data_dir, parse_precon_datetime
 
 
 OFFICIAL_DICT: Dict[str, Tuple[str, str]] = {
@@ -82,8 +83,9 @@ def main() -> None:
     out_dir = base_dir / "reports" / "expansion"
     out_dir.mkdir(parents=True, exist_ok=True)
 
+    data_dir = get_data_dir()
     house_files = sorted(
-        base_dir.glob("House*.csv"),
+        data_dir.glob("House*.csv"),
         key=lambda p: int(p.stem.replace("House", "")),
     )
     print(f"Found {len(house_files)} PRECON CSV files.")
@@ -96,8 +98,9 @@ def main() -> None:
         house_id = fpath.stem
         cols = pd.read_csv(fpath, nrows=0).columns.tolist()
         dtype_map = {c: "float32" for c in cols if c != "Date_Time"}
-        df = pd.read_csv(fpath, dtype=dtype_map, parse_dates=["Date_Time"])
-        df = df.sort_values("Date_Time")
+        df = pd.read_csv(fpath, dtype=dtype_map)
+        df["Date_Time"] = parse_precon_datetime(df["Date_Time"])
+        df = df.dropna(subset=["Date_Time"]).sort_values("Date_Time")
 
         n_rows = int(len(df))
         n_cols = int(len(cols))

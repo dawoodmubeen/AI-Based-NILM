@@ -26,7 +26,7 @@ import pandas as pd
 from sklearn.ensemble import RandomForestRegressor, ExtraTreesRegressor, HistGradientBoostingRegressor
 from sklearn.metrics import mean_absolute_error, root_mean_squared_error, r2_score
 
-from src.config import get_house_csv, get_checkpoints_dir
+from src.config import get_house_csv, get_checkpoints_dir, parse_precon_datetime
 from src.preprocessing.resampling import resample_power_data
 from src.preprocessing.feature_engineering import build_features, get_feature_names
 from src.expansion.eligibility import build_eligibility_report
@@ -44,8 +44,9 @@ def _prepare_house_xy(
     """Load house CSV, resample to 5-min means, build 25 causal features & target sum."""
     use_cols = ["Date_Time", "Usage_kW"] + target_cols
     dtype_map = {c: "float32" for c in use_cols if c != "Date_Time"}
-    df = pd.read_csv(csv_path, usecols=use_cols, dtype=dtype_map, parse_dates=["Date_Time"])
-    df = df.sort_values("Date_Time").drop_duplicates(subset=["Date_Time"]).reset_index(drop=True)
+    df = pd.read_csv(csv_path, usecols=use_cols, dtype=dtype_map)
+    df["Date_Time"] = parse_precon_datetime(df["Date_Time"])
+    df = df.dropna(subset=["Date_Time"]).sort_values("Date_Time").drop_duplicates(subset=["Date_Time"]).reset_index(drop=True)
 
     df_5m = resample_power_data(df, freq="5min")
     X, valid_ts = build_features(df_5m, aggregate_col="Usage_kW", drop_warmup=True)

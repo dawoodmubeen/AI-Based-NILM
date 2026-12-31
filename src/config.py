@@ -13,6 +13,17 @@ Environment Variables:
 
 import os
 from pathlib import Path
+import pandas as pd
+
+
+def parse_precon_datetime(series: pd.Series) -> pd.Series:
+    """Parse Date_Time supporting both ISO strings and Google Sheets serial dates."""
+    if pd.api.types.is_numeric_dtype(series):
+        return pd.to_datetime(series, unit="D", origin="1899-12-30", errors="coerce")
+    num_ts = pd.to_numeric(series, errors="coerce")
+    if num_ts.notna().mean() > 0.9:
+        return pd.to_datetime(num_ts, unit="D", origin="1899-12-30", errors="coerce")
+    return pd.to_datetime(series, errors="coerce")
 
 
 PROJECT_ROOT: Path = Path(__file__).resolve().parents[1]
