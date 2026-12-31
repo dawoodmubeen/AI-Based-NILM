@@ -1,0 +1,14 @@
+{
+  "target_cols": [
+    "AC_DR_kW",
+    "AC_BR_kW",
+    "UPS_kW",
+    "WD_kW",
+    "Refrigerator_kW"
+  ],
+  "num_targets": 5,
+  "excluded_cols": [
+    "AC_LR_kW"
+  ],
+  "exclusion_reason": "AC_LR_kW had 0.0% active time (>0.01 kW) and max 0.0055 kW in Phase 2 EDA."
+}

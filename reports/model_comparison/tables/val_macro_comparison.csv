@@ -1,0 +1,7 @@
+model,Macro_MAE_kW,Macro_RMSE_kW,Macro_R2,Macro_Explained_Variance,Macro_Energy_Error_Pct
+gradient_boosting,0.06824,0.11368,-0.0613,0.0743,47.48
+random_forest,0.06968,0.11697,-0.0896,0.0275,65.78
+knn,0.0697,0.12386,-0.3226,-0.2552,51.71
+extra_trees,0.07084,0.11527,-0.0426,0.0838,66.57
+Baseline_Proportional,0.0821,0.12444,-0.3005,-0.184,68.74
+Baseline_Mean,0.09284,0.12903,-0.3266,-0.0321,97.44

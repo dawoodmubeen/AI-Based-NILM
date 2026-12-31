@@ -1,0 +1,9 @@
+model,n_estimators,max_depth,min_samples_split,min_samples_leaf,max_features,val_macro_MAE,val_macro_RMSE,val_macro_R2,train_s,val_pred_s
+RandomForest,100,,5,4,0.7,0.06968,0.11697,-0.0896,30.05,0.17
+RandomForest,200,10.0,5,4,0.7,0.06998,0.11735,-0.1373,37.75,0.2
+RandomForest,300,10.0,2,1,0.7,0.0701,0.11749,-0.1436,57.56,0.26
+RandomForest,200,20.0,2,2,sqrt,0.07028,0.11459,-0.0407,20.9,0.31
+RandomForest,200,30.0,5,2,sqrt,0.07032,0.1145,-0.045,21.2,0.29
+RandomForest,300,20.0,10,4,0.7,0.07039,0.119,-0.1785,86.07,0.35
+RandomForest,200,20.0,5,4,0.7,0.07047,0.11916,-0.1862,58.47,0.26
+RandomForest,100,10.0,2,2,sqrt,0.07132,0.11477,-0.0565,6.43,0.1

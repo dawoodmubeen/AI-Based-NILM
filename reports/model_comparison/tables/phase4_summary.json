@@ -1,0 +1,44 @@
+{
+  "best_validation_model": "gradient_boosting",
+  "best_params": {
+    "random_forest": {
+      "n_estimators": 100,
+      "max_depth": null,
+      "min_samples_split": 5,
+      "min_samples_leaf": 4,
+      "max_features": 0.7
+    },
+    "knn": {
+      "scaler": "standard",
+      "n_neighbors": 21,
+      "weights": "uniform",
+      "p": 1
+    },
+    "gradient_boosting": {
+      "n_estimators": 100,
+      "learning_rate": 0.05,
+      "max_depth": 3,
+      "subsample": 0.8
+    },
+    "extra_trees": {
+      "n_estimators": 300,
+      "max_depth": 20,
+      "min_samples_split": 5,
+      "min_samples_leaf": 2,
+      "max_features": 0.7
+    }
+  },
+  "figures_saved": [
+    "01_model_comparison_macro.png",
+    "02_per_appliance_mae.png",
+    "03_per_appliance_rmse.png",
+    "04_per_appliance_r2.png",
+    "05_actual_vs_pred_timeseries.png",
+    "06_actual_vs_pred_scatter.png",
+    "07_residual_distributions.png",
+    "08_residual_vs_actual.png",
+    "09_feature_importance_comparison.png",
+    "10_24h_disaggregation_demo.png"
+  ],
+  "reload_verification_passed": true
+}

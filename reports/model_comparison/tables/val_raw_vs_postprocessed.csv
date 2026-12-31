@@ -1,0 +1,9 @@
+stage,model,Macro_MAE_kW,Macro_RMSE_kW,Macro_R2,Macro_Explained_Variance,Macro_Energy_Error_Pct
+raw,random_forest_raw,0.06968,0.11697,-0.0896,0.0275,65.78
+postprocessed,random_forest,0.06968,0.11697,-0.0896,0.0275,65.78
+raw,knn_raw,0.07042,0.12449,-0.3447,-0.2725,52.56
+postprocessed,knn,0.0697,0.12386,-0.3226,-0.2552,51.71
+raw,gradient_boosting_raw,0.0684,0.1137,-0.0617,0.0751,47.7
+postprocessed,gradient_boosting,0.06824,0.11368,-0.0613,0.0743,47.48
+raw,extra_trees_raw,0.07086,0.11528,-0.0427,0.0839,66.6
+postprocessed,extra_trees,0.07084,0.11527,-0.0426,0.0838,66.57

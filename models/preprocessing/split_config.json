@@ -1,0 +1,43 @@
+{
+  "strategy": "chronological",
+  "val_start": "2019-02-01 00:00:00",
+  "test_start": "2019-04-01 00:00:00",
+  "splits": {
+    "train": {
+      "rows": 70548,
+      "x_cols": 25,
+      "y_cols": 5,
+      "start": "2018-06-01 01:00:00",
+      "end": "2019-01-31 23:55:00",
+      "x_na": 0,
+      "y_na": 0,
+      "x_inf": 0,
+      "y_inf": 0,
+      "target_overlap_in_x": []
+    },
+    "val": {
+      "rows": 16992,
+      "x_cols": 25,
+      "y_cols": 5,
+      "start": "2019-02-01 00:00:00",
+      "end": "2019-03-31 23:55:00",
+      "x_na": 0,
+      "y_na": 0,
+      "x_inf": 0,
+      "y_inf": 0,
+      "target_overlap_in_x": []
+    },
+    "test": {
+      "rows": 17568,
+      "x_cols": 25,
+      "y_cols": 5,
+      "start": "2019-04-01 00:00:00",
+      "end": "2019-05-31 23:55:00",
+      "x_na": 0,
+      "y_na": 0,
+      "x_inf": 0,
+      "y_inf": 0,
+      "target_overlap_in_x": []
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "structure": {
+    "file_name": "House31.csv",
+    "file_size_mb": 34.5,
+    "rows": 525600,
+    "columns": 8,
+    "column_names": [
+      "Date_Time",
+      "Usage_kW",
+      "AC_LR_kW",
+      "AC_DR_kW",
+      "AC_BR_kW",
+      "UPS_kW",
+      "WD_kW",
+      "Refrigerator_kW"
+    ],
+    "memory_mb": 18.05,
+    "first_timestamp": "2018-06-01 00:00:00",
+    "last_timestamp": "2019-05-31 23:59:00",
+    "duration_days": 365.0,
+    "sampling_interval_mode": "0 days 00:01:00",
+    "non_1min_intervals": 0,
+    "missing_timestamps_vs_continuous": 0,
+    "is_continuous_1min": true,
+    "targets_present": [
+      "AC_LR_kW",
+      "AC_DR_kW",
+      "AC_BR_kW",
+      "UPS_kW",
+      "WD_kW",
+      "Refrigerator_kW"
+    ],
+    "targets_missing": []
+  },
+  "quality_scalars": {
+    "total_rows": 525600,
+    "duplicate_rows": 0,
+    "duplicate_timestamps": 0,
+    "duplicate_timestamps_different_readings": 0,
+    "invalid_timestamps": 0
+  },
+  "consistency": {
+    "total_aggregate_kwh": 10837.17,
+    "total_monitored_kwh": 5523.79,
+    "unmonitored_residual_kwh": 5313.38,
+    "explained_pct": 50.97,
+    "unmonitored_pct": 49.03,
+    "rows_subsum_gt_aggregate": 198,
+    "pct_subsum_gt_aggregate": 0.0377,
+    "max_excess_kw": 0.0069,
+    "top_exceedance_hours": {
+      "17": 81,
+      "16": 37,
+      "13": 23,
+      "15": 20,
+      "18": 17
+    },
+    "mean_residual_kw": 0.6066,
+    "median_residual_kw": 0.1621
+  },
+  "figures_generated": [
+    "01_aggregate_consumption_over_time.png",
+    "02_appliance_consumption_over_time.png",
+    "03_daily_aggregate_energy.png",
+    "04_hourly_average_profile.png",
+    "05_appliance_activity_distribution.png",
+    "06_appliance_consumption_distributions.png",
+    "07_power_boxplots.png",
+    "08_correlation_heatmap.png",
+    "09_aggregate_vs_monitored_loads.png",
+    "10_monthly_energy_comparison.png",
+    "11_appliance_energy_contribution.png",
+    "12_hour_dayofweek_heatmap.png"
+  ]
+}

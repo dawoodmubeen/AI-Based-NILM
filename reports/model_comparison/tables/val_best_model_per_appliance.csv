@@ -1,0 +1,6 @@
+target,model,MAE_kW,RMSE_kW,R2
+AC_BR_kW,gradient_boosting,0.04084,0.08211,-0.3933
+AC_DR_kW,gradient_boosting,0.1008,0.17265,0.2752
+Refrigerator_kW,random_forest,0.0642,0.11738,0.1361
+UPS_kW,extra_trees,0.03425,0.04282,0.0248
+WD_kW,random_forest,0.08405,0.13903,0.263

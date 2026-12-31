@@ -1,0 +1,43 @@
+Household_ID,Rows,Aggregate_Usage_kW,AC_Targets_Count,AC_Columns,Refrigerator,Freezer,UPS,Water_Dispenser,Water_Pump,Washing_Machine,Microwave,Iron,Combined_Appliances,Room_Level_Circuits,Has_Room_Circuits
+House1,462240,1,3,"AC_DR_kW, AC_Dr_kW, AC_BR_kW",0,0,1,0,0,0,0,0,None,"LR_kW, Kitchen_kW",1
+House2,525600,1,3,"AC_LR_kW, AC_DR_kW, AC_BR_kW",0,0,1,0,0,0,0,0,None,Kitchen_kW,1
+House3,525600,1,2,"AC_kW, AC_kW.1",0,0,0,0,0,0,0,0,None,Kitchen_kW,1
+House4,525600,1,4,"AC_DR_kW, AC_BR_kW, AC_LR_kW, AC_MBR_kW",0,0,0,0,0,0,0,0,None,Kitchen_kW,1
+House5,525600,1,1,AC_kW,1,0,1,0,0,0,0,0,None,None,0
+House6,286560,1,2,"AC_DR_kW, AC_MBR_kW",0,0,1,0,0,0,0,0,None,Kitchen_kW,1
+House7,525600,1,2,"AC_LR_kW, AC_MBR_kW",0,0,1,0,0,0,0,0,None,Kitchen_kW,1
+House8,525600,1,1,AC_kW,1,0,1,0,0,0,0,0,None,None,0
+House9,525600,1,4,"AC_LR_kW, AC_BR_kW, AC_kW, AC_kW.1",0,0,0,0,1,0,0,0,None,Kitchen_kW,1
+House10,525600,1,2,"AC_kW, AC_kW.1",0,0,1,0,0,0,0,0,None,Kitchen_kW,1
+House11,525600,1,1,AC_kW,0,0,1,0,0,0,0,0,None,Non_UPS_kW,1
+House12,525600,1,0,None,0,0,0,0,0,0,0,0,None,None,0
+House13,525600,1,2,"AC_LR_kW, AC_BR_kW",0,0,1,0,0,0,0,0,None,None,0
+House14,525600,1,3,"AC_GR_kW, AC_MBR_kW, AC_LR_kW",0,0,0,0,0,0,0,0,None,"BR_kW, Kitchen_kW",1
+House15,525600,1,2,"AC_BR_kW, AC_BR_kW.1",0,0,0,0,0,0,0,0,None,"Kitchen_kW, LR_kW",1
+House16,525600,1,5,"AC_BR_kW, AC_GR_kW, AC_SR_kW, AC_BR_kW.1, AC_MBR_kW",1,0,0,0,0,0,0,0,None,"Laundary_kW, Kitchen1_kW, Kitchen2_kW",1
+House17,525600,1,3,"AC_BR_kW, AC_LR_kW, AC_DR_kW",0,0,0,0,0,0,0,0,None,None,0
+House18,525600,1,1,AC_kW,0,0,0,0,0,0,0,0,None,None,0
+House19,525600,1,2,"AC_BR_kW, AC_DR_kW",0,0,1,0,0,0,0,0,None,Kitchen_kW,1
+House20,525600,1,2,"AC_kW, W_AC_kW",0,0,1,0,0,0,0,0,None,None,0
+House21,525600,1,1,AC_BR_kW,0,0,0,0,1,0,0,0,None,Kitchen_kW,1
+House22,525600,1,0,None,0,0,0,0,0,0,0,0,None,None,0
+House23,525600,1,3,"AC_BR1_kW, AC_BR2_kW, AC_BR3_kW",0,0,0,0,0,0,0,0,None,Kitchen_kW,1
+House24,525600,1,3,"AC_BR_kW, AC_LR_kW, AC_BR_kW.1",0,0,0,0,0,0,0,0,None,"Kitchen_kW, BR_kW",1
+House25,525600,1,2,"AC_BR_kW, AC_BR_kW.1",0,0,0,0,0,0,0,0,None,None,0
+House26,525600,1,0,None,0,0,0,0,0,0,0,0,None,None,0
+House27,525600,1,0,None,0,0,0,0,0,0,0,0,None,None,0
+House28,525600,1,1,Ac_kW,0,0,0,0,0,0,0,0,None,None,0
+House29,525600,1,2,"AC_LR_kW, AC_MBR_kW",0,0,0,0,0,0,0,0,None,"Laundary_kW, Kitchen_kW",1
+House30,740160,1,0,None,0,0,0,0,0,0,0,0,None,None,0
+House31,525600,1,3,"AC_LR_kW, AC_DR_kW, AC_BR_kW",1,0,1,1,0,0,0,0,None,None,0
+House32,525600,1,4,"AC_Reg_kW, AC_MB_kW, AC_BR_kW, AC_kW",0,0,0,0,1,0,0,0,None,None,0
+House33,525600,1,2,"AC_BR_kW, AC_DNR_kW",0,0,0,0,0,0,0,0,None,Kitchen_kW,1
+House34,525600,1,0,None,0,0,0,0,0,0,0,0,None,None,0
+House35,524161,1,3,"AC_kW, AC_UPS_kW, AC_kW.1",1,1,0,0,1,0,0,0,AC_UPS_kW,None,0
+House36,525600,1,2,"AC_kW, AC_kW.1",0,0,0,0,1,0,0,0,None,Kitchen_kW,1
+House37,525600,1,2,"AC_kW, AC_kW.1",0,0,0,0,1,0,0,0,None,Kitchen_kW,1
+House38,364320,1,2,"AC_BR_kW.1, AC_BR_kW.2",1,0,1,1,0,0,0,0,None,None,0
+House39,525600,1,0,None,0,0,0,0,0,0,0,0,None,None,0
+House40,525600,1,1,AC_kW,0,0,0,0,0,0,0,0,None,Kitchen_kW,1
+House41,525600,1,0,None,0,0,0,0,0,0,0,0,None,None,0
+House42,525600,1,1,AC_BR_kW,1,0,0,0,0,0,0,0,None,Kitchen_kW,1

@@ -1,0 +1,88 @@
+{
+  "cleaning": {
+    "source_file": "House31.csv",
+    "original_rows": 525600,
+    "cleaned_rows": 525600,
+    "invalid_timestamps_removed": 0,
+    "duplicate_timestamps_removed": 0,
+    "excluded_columns": [
+      "AC_LR_kW"
+    ],
+    "missing_before": {
+      "Date_Time": 0,
+      "Usage_kW": 0,
+      "AC_LR_kW": 0,
+      "AC_DR_kW": 0,
+      "AC_BR_kW": 0,
+      "UPS_kW": 0,
+      "WD_kW": 0,
+      "Refrigerator_kW": 0
+    },
+    "total_missing_before": 0,
+    "missing_after": {
+      "Date_Time": 0,
+      "Usage_kW": 0,
+      "AC_LR_kW": 0,
+      "AC_DR_kW": 0,
+      "AC_BR_kW": 0,
+      "UPS_kW": 0,
+      "WD_kW": 0,
+      "Refrigerator_kW": 0
+    },
+    "total_missing_after": 0,
+    "start_timestamp": "2018-06-01 00:00:00",
+    "end_timestamp": "2019-05-31 23:59:00"
+  },
+  "resampled_rows_before_warmup_drop": 105120,
+  "modeling_rows_after_warmup_drop": 105108,
+  "num_features": 25,
+  "num_targets": 5,
+  "causality_check_passed": true,
+  "splits": {
+    "train": {
+      "rows": 70548,
+      "x_cols": 25,
+      "y_cols": 5,
+      "start": "2018-06-01 01:00:00",
+      "end": "2019-01-31 23:55:00",
+      "x_na": 0,
+      "y_na": 0,
+      "x_inf": 0,
+      "y_inf": 0,
+      "target_overlap_in_x": []
+    },
+    "val": {
+      "rows": 16992,
+      "x_cols": 25,
+      "y_cols": 5,
+      "start": "2019-02-01 00:00:00",
+      "end": "2019-03-31 23:55:00",
+      "x_na": 0,
+      "y_na": 0,
+      "x_inf": 0,
+      "y_inf": 0,
+      "target_overlap_in_x": []
+    },
+    "test": {
+      "rows": 17568,
+      "x_cols": 25,
+      "y_cols": 5,
+      "start": "2019-04-01 00:00:00",
+      "end": "2019-05-31 23:55:00",
+      "x_na": 0,
+      "y_na": 0,
+      "x_inf": 0,
+      "y_inf": 0,
+      "target_overlap_in_x": []
+    }
+  },
+  "scalers_saved": {
+    "standard_scaler": "standard_scaler.joblib",
+    "minmax_scaler": "minmax_scaler.joblib"
+  },
+  "figures_saved": [
+    "01_chronological_split.png",
+    "02_energy_preservation.png",
+    "03_split_target_distributions.png"
+  ]
+}

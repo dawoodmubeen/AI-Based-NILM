@@ -1,0 +1,39 @@
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Secrets & Credentials
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+secrets.toml
+
+# Raw & Processed Datasets (Do NOT upload 1.01 GB PRECON CSVs to GitHub)
+House*.csv
+dataset/raw/
+dataset/processed/
+
+# Checkpoints & Temporary Files
+checkpoints/
+*.tmp
+*.bak
+
+# Large Trained Model Artifacts (> 10 MB excluded from GitHub; keep lightweight models)
+models/trained/extra_trees.joblib
+models/trained/random_forest.joblib
+models/expansion/total_ac/model.joblib
+models/expansion/refrigerator/model.joblib
+models/expansion/kitchen/model.joblib
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

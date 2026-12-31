@@ -1,0 +1,7 @@
+column,energy_1min_kWh,energy_5min_kWh,abs_diff_kWh,pct_diff
+Usage_kW,10837.1665,10837.1665,0.0,0.0
+AC_DR_kW,1575.6122,1575.6122,0.0,0.0
+AC_BR_kW,720.9628,720.9628,0.0,0.0
+UPS_kW,1210.9231,1210.9231,0.0,0.0
+WD_kW,624.906,624.906,-0.0,-0.0
+Refrigerator_kW,1382.4583,1382.4583,0.0,0.0

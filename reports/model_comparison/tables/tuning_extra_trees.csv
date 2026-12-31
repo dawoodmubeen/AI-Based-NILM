@@ -1,0 +1,9 @@
+model,n_estimators,max_depth,min_samples_split,min_samples_leaf,max_features,val_macro_MAE,val_macro_RMSE,val_macro_R2,train_s,val_pred_s
+ExtraTrees,300,20.0,5,2,0.7,0.07086,0.11528,-0.0427,23.14,0.27
+ExtraTrees,200,20.0,5,2,0.7,0.0709,0.11548,-0.0448,15.64,0.2
+ExtraTrees,300,10.0,2,1,0.7,0.07128,0.11298,0.0007,10.99,0.18
+ExtraTrees,100,,5,2,0.7,0.07153,0.11603,-0.062,8.75,0.12
+ExtraTrees,200,10.0,5,2,0.7,0.07156,0.11356,-0.0124,7.24,0.13
+ExtraTrees,200,30.0,5,2,sqrt,0.07385,0.11579,-0.1083,7.48,0.22
+ExtraTrees,200,20.0,2,2,sqrt,0.0744,0.11606,-0.1235,6.36,0.19
+ExtraTrees,100,10.0,2,2,sqrt,0.07685,0.11617,-0.1245,1.29,0.07

@@ -1,0 +1,3 @@
+house_file,rows,start_date,end_date,is_continuous_1min,total_missing_values,zero_usage_count,submeter_columns,shared_with_house31,num_shared_with_house31
+House4.csv,525600,2018-06-01 00:00:00,2019-05-31 23:59:00,True,0,0,"AC_DR_kW, Kitchen_kW, AC_BR_kW, AC_LR_kW, AC_MBR_kW","AC_DR_kW, AC_BR_kW, AC_LR_kW",3
+House42.csv,525600,2018-06-01 00:00:00,2019-05-31 23:59:00,True,0,0,"Kitchen_kW, AC_BR_kW, Refrigerator_kW","AC_BR_kW, Refrigerator_kW",2

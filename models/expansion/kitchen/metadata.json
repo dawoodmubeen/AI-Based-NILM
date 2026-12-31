@@ -1,0 +1,113 @@
+{
+  "target_key": "kitchen",
+  "target_label": "Kitchen_kW (Grouped)",
+  "is_grouped_load": true,
+  "best_model": "ExtraTrees",
+  "eligible_houses": [
+    "House1",
+    "House2",
+    "House4",
+    "House7",
+    "House9",
+    "House15",
+    "House19",
+    "House21",
+    "House23",
+    "House29",
+    "House33",
+    "House36",
+    "House37",
+    "House40",
+    "House42"
+  ],
+  "num_eligible_houses": 15,
+  "house_columns": {
+    "House1": [
+      "Kitchen_kW"
+    ],
+    "House2": [
+      "Kitchen_kW"
+    ],
+    "House4": [
+      "Kitchen_kW"
+    ],
+    "House7": [
+      "Kitchen_kW"
+    ],
+    "House9": [
+      "Kitchen_kW"
+    ],
+    "House15": [
+      "Kitchen_kW"
+    ],
+    "House19": [
+      "Kitchen_kW"
+    ],
+    "House21": [
+      "Kitchen_kW"
+    ],
+    "House23": [
+      "Kitchen_kW"
+    ],
+    "House29": [
+      "Kitchen_kW"
+    ],
+    "House33": [
+      "Kitchen_kW"
+    ],
+    "House36": [
+      "Kitchen_kW"
+    ],
+    "House37": [
+      "Kitchen_kW"
+    ],
+    "House40": [
+      "Kitchen_kW"
+    ],
+    "House42": [
+      "Kitchen_kW"
+    ]
+  },
+  "feature_names": [
+    "Usage_kW",
+    "lag_1_5m",
+    "lag_2_10m",
+    "lag_3_15m",
+    "lag_6_30m",
+    "lag_12_60m",
+    "diff_1_5m",
+    "diff_2_10m",
+    "diff_3_15m",
+    "roll_mean_15m",
+    "roll_mean_30m",
+    "roll_mean_1h",
+    "roll_std_1h",
+    "roll_min_1h",
+    "roll_max_1h",
+    "hour",
+    "day_of_week",
+    "month",
+    "is_weekend",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "month_sin",
+    "month_cos"
+  ],
+  "full_train_rows": 120000,
+  "full_train_time_s": 18.76,
+  "artifact_size_mb": 32.718,
+  "loho_mean_metrics": {
+    "target": "Kitchen_kW (Grouped)",
+    "model": "ExtraTrees",
+    "MAE_kW": 0.12355,
+    "RMSE_kW": 0.18794,
+    "R2": -0.4918,
+    "Bias_kW": -0.00631,
+    "Energy_Error_Pct": 85.66,
+    "train_s": 15.88,
+    "pred_s": 0.955
+  },
+  "reload_verified": true
+}

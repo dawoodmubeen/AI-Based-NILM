@@ -1,0 +1,73 @@
+{
+  "target_key": "water_pump",
+  "target_label": "WP_kW",
+  "is_grouped_load": false,
+  "best_model": "GradientBoosting",
+  "eligible_houses": [
+    "House9",
+    "House21",
+    "House32",
+    "House36",
+    "House37"
+  ],
+  "num_eligible_houses": 5,
+  "house_columns": {
+    "House9": [
+      "WP_kW"
+    ],
+    "House21": [
+      "WP_kW"
+    ],
+    "House32": [
+      "WP_kW"
+    ],
+    "House36": [
+      "WP_kW"
+    ],
+    "House37": [
+      "WP_kW"
+    ]
+  },
+  "feature_names": [
+    "Usage_kW",
+    "lag_1_5m",
+    "lag_2_10m",
+    "lag_3_15m",
+    "lag_6_30m",
+    "lag_12_60m",
+    "diff_1_5m",
+    "diff_2_10m",
+    "diff_3_15m",
+    "roll_mean_15m",
+    "roll_mean_30m",
+    "roll_mean_1h",
+    "roll_std_1h",
+    "roll_min_1h",
+    "roll_max_1h",
+    "hour",
+    "day_of_week",
+    "month",
+    "is_weekend",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "month_sin",
+    "month_cos"
+  ],
+  "full_train_rows": 125000,
+  "full_train_time_s": 2.29,
+  "artifact_size_mb": 0.127,
+  "loho_mean_metrics": {
+    "target": "WP_kW",
+    "model": "GradientBoosting",
+    "MAE_kW": 0.07009,
+    "RMSE_kW": 0.1559,
+    "R2": -1.2256,
+    "Bias_kW": -0.0005,
+    "Energy_Error_Pct": 74.58,
+    "train_s": 1.94,
+    "pred_s": 0.345
+  },
+  "reload_verified": true
+}
