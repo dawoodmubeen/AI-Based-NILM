@@ -72,6 +72,7 @@ def check_feature_causality(
     perturbing all Usage_kW values strictly after `probe_idx` must leave
     every engineered feature at or before `probe_idx` bit-for-bit identical.
     """
+    probe_idx = min(probe_idx, max(len(df_resampled) - 2, 15))
     X_orig, _ = build_features(df_resampled.iloc[: probe_idx + 100].copy(), aggregate_col=aggregate_col, drop_warmup=True)
 
     df_perturbed = df_resampled.iloc[: probe_idx + 100].copy()

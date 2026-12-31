@@ -32,8 +32,15 @@ def load_and_clean_house_data(
     df = pd.read_csv(csv_path, dtype=dtype_map)
     original_rows = int(len(df))
 
-    # Parse and validate Date_Time
-    df["Date_Time"] = pd.to_datetime(df["Date_Time"], errors="coerce")
+    # Parse and validate Date_Time (supports ISO strings & Google Sheets serial dates)
+    if pd.api.types.is_numeric_dtype(df["Date_Time"]):
+        df["Date_Time"] = pd.to_datetime(df["Date_Time"], unit="D", origin="1899-12-30", errors="coerce")
+    else:
+        num_ts = pd.to_numeric(df["Date_Time"], errors="coerce")
+        if num_ts.notna().mean() > 0.9:
+            df["Date_Time"] = pd.to_datetime(num_ts, unit="D", origin="1899-12-30", errors="coerce")
+        else:
+            df["Date_Time"] = pd.to_datetime(df["Date_Time"], errors="coerce")
     invalid_ts = int(df["Date_Time"].isna().sum())
     if invalid_ts > 0:
         df = df.dropna(subset=["Date_Time"]).copy()
